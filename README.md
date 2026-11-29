@@ -29,6 +29,7 @@
 [![Manage CLI](https://img.shields.io/badge/🐍_Django_CLI-manage.py-0d9488?style=flat-square)](manage.py)
 [![Contributing Guidelines](https://img.shields.io/badge/🤝_Contributing-CONTRIBUTING.md-9333ea?style=flat-square)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/📜_Code_of_Conduct-CODE__OF__CONDUCT.md-0d9488?style=flat-square)](CODE_OF_CONDUCT.md)
+[![Security Policy](https://img.shields.io/badge/🔒_Security_Policy-SECURITY.md-dc2626?style=flat-square)](SECURITY.md)
 [![MIT License](https://img.shields.io/badge/⚖_License-LICENSE-16a34a?style=flat-square)](LICENSE)
 [![Requirements](https://img.shields.io/badge/📋_Dependencies-requirements.txt-d97706?style=flat-square)](requirements.txt)
 
@@ -87,6 +88,7 @@
 - 📦 [Python Package Dependencies (`requirements.txt`)](requirements.txt)
 - 🤝 [Developer Contribution Guidelines (`CONTRIBUTING.md`)](CONTRIBUTING.md)
 - 📜 [Contributor Code of Conduct (`CODE_OF_CONDUCT.md`)](CODE_OF_CONDUCT.md)
+- 🛡️ [Security Policy & Vulnerability Reporting (`SECURITY.md`)](SECURITY.md)
 - ⚖️ [MIT License File (`LICENSE`)](LICENSE)
 
 ---
@@ -393,6 +395,9 @@ All **23 automated unit & integration tests** validate auto-seeding, authenticat
 │   ├── 📕 CHED_Status_5_OAS_Security_Compliance.pdf
 │   ├── 📖 CHED_STATUS_6_NON_FUNCTIONAL_REQUIREMENTS.md
 │   └── 📕 oas.pdf                 # CHED Status 6 Non-Functional Requirements (NFRs) Report PDF
+├── 📂 docs/                       📐 Draw.io Security Architecture Diagrams
+│   ├── 📐 security_architecture.drawio.svg # 4-Layer Security & RA 10173 Defense SVG diagram
+│   └── 📐 security_architecture.drawio     # Editable Draw.io source for security architecture
 ├── 📂 empowered_project/          ⚙️ Django project configuration package
 │   ├── 🐍 __init__.py             # Package initializer
 │   ├── 🐍 settings.py             # Project settings, DB config & 15m expiring session cookies
@@ -455,6 +460,7 @@ All **23 automated unit & integration tests** validate auto-seeding, authenticat
 ├── 📦 requirements.txt            # Python package dependencies
 ├── 🤝 CONTRIBUTING.md             # Developer contribution guidelines & PR workflow
 ├── 📜 CODE_OF_CONDUCT.md          # Contributor Code of Conduct (Contributor Covenant v2.1)
+├── 🛡️ SECURITY.md                 # Security policy, RA 10173 safeguards & vulnerability reporting
 ├── 📄 LICENSE                     # MIT License
 └── 📄 README.md                   # System documentation
 ```

@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" modified="2026-11-29T12:56:00.000Z" agent="EmpowerED API v2.0" version="24.0.0" type="device">
+  <diagram id="empowered-security-arch" name="4-Layer Security Architecture">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="960" pageHeight="320" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="l1" value="LAYER 1: IDENTITY &amp; SSO&#xa;• @tip.edu.ph &amp; Microsoft OAuth 2.0&#xa;• Per-Login tip_oauth_... Token&#xa;• 15-Min Sliding Session Cookie (900s)&#xa;• HttpOnly + Auto-Logout Guard" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d1629;strokeColor=#38bdf8;fontColor=#f8fafc;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="25" y="70" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="LAYER 2: RBAC &amp; BEARER AUTH&#xa;• Level 1 Read (403 Block)&#xa;• Level 2 Write (Matrix &amp; ABET)&#xa;• Level 3 Admin (Key Rotation)&#xa;• secrets.compare_digest() Bearer Auth" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d1629;strokeColor=#f59e0b;fontColor=#f8fafc;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="260" y="70" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="LAYER 3: RA 10173 PRIVACY&#xa;• SHA-256 Student ID Anonymization&#xa;• Zero Raw PII Stored in DB&#xa;• Atomic ORM Transactions&#xa;• Masked API &amp; OAuth Keys" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d1629;strokeColor=#10b981;fontColor=#f8fafc;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="495" y="70" width="210" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" value="LAYER 4: AUDIT &amp; SSR SEAL&#xa;• Immutable SHA-256 DPAAuditLog&#xa;• SYNC / WRITE / AUTH / EXPORT&#xa;• Two-Phase ABET Print Seal&#xa;• 23 Automated Security Tests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0d1629;strokeColor=#a855f7;fontColor=#f8fafc;fontStyle=1;align=left;spacingLeft=12;" vertex="1" parent="1">
+          <mxGeometry x="730" y="70" width="205" height="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
