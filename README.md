@@ -18,6 +18,8 @@
 [![CHED Status 5 PDF](https://img.shields.io/badge/📄_Status_5_PDF-CHED__Status__5__OAS__Security__Compliance.pdf-f97316?style=flat-square)](documents/CHED_Status_5_OAS_Security_Compliance.pdf)
 [![CHED Status 6 NFRs](https://img.shields.io/badge/🚀_CHED_Status_6-CHED__STATUS__6__NON__FUNCTIONAL__REQUIREMENTS.md-0284c7?style=flat-square)](documents/CHED_STATUS_6_NON_FUNCTIONAL_REQUIREMENTS.md)
 [![CHED Status 6 PDF](https://img.shields.io/badge/📄_Status_6_PDF-oas.pdf-16a34a?style=flat-square)](documents/oas.pdf)
+[![CHED Status 7 Dependencies](https://img.shields.io/badge/🔌_CHED_Status_7-CHED__STATUS__7__TECHNICAL__DEPENDENCIES.md-7c3aed?style=flat-square)](documents/CHED_STATUS_7_TECHNICAL_DEPENDENCIES.md)
+[![CHED Status 7 PDF](https://img.shields.io/badge/📄_Status_7_PDF-OAS.pdf-15803d?style=flat-square)](OAS.pdf)
 [![Project Settings](https://img.shields.io/badge/🔧_Settings-settings.py-2563eb?style=flat-square)](empowered_project/settings.py)
 [![Data Models](https://img.shields.io/badge/📦_ORM_Models-models.py-6366f1?style=flat-square)](analytics/models.py)
 [![Analytics Engine & PDF](https://img.shields.io/badge/📊_Services-services.py-0891b2?style=flat-square)](analytics/services.py)
@@ -76,6 +78,8 @@
 - 📄 [CHED Status 5 — Official Letterhead Security & Compliance PDF (`documents/CHED_Status_5_OAS_Security_Compliance.pdf`)](documents/CHED_Status_5_OAS_Security_Compliance.pdf)
 - ⚡ [CHED Status 6 — Non-Functional Requirements (NFRs) Report (`documents/CHED_STATUS_6_NON_FUNCTIONAL_REQUIREMENTS.md`)](documents/CHED_STATUS_6_NON_FUNCTIONAL_REQUIREMENTS.md)
 - 📄 [CHED Status 6 — Official Letterhead NFRs PDF (`documents/oas.pdf`)](documents/oas.pdf)
+- 🔌 [CHED Status 7 — Technical Dependencies & Bottleneck Mitigation Report (`documents/CHED_STATUS_7_TECHNICAL_DEPENDENCIES.md`)](documents/CHED_STATUS_7_TECHNICAL_DEPENDENCIES.md)
+- 📄 [CHED Status 7 — Official Letterhead Technical Dependencies PDF (`OAS.pdf` / `documents/CHED_Status_7_OAS_Technical_Dependencies.pdf`)](OAS.pdf)
 - 📸 [Web Application Output Screenshots (`documents/screenshots/`)](documents/screenshots/)
 - ⚙️ [Django Project & Session Configuration (`empowered_project/settings.py`)](empowered_project/settings.py)
 - 🗄️ [Database Schema & RA 10173 Hash Generator (`analytics/models.py`)](analytics/models.py)
@@ -394,7 +398,9 @@ All **23 automated unit & integration tests** validate auto-seeding, authenticat
 │   ├── 📖 CHED_STATUS_5_SECURITY_AND_COMPLIANCE.md
 │   ├── 📕 CHED_Status_5_OAS_Security_Compliance.pdf
 │   ├── 📖 CHED_STATUS_6_NON_FUNCTIONAL_REQUIREMENTS.md
-│   └── 📕 oas.pdf                 # CHED Status 6 Non-Functional Requirements (NFRs) Report PDF
+│   ├── 📕 oas.pdf                 # CHED Status 6 Non-Functional Requirements (NFRs) Report PDF
+│   ├── 📖 CHED_STATUS_7_TECHNICAL_DEPENDENCIES.md
+│   └── 📕 CHED_Status_7_OAS_Technical_Dependencies.pdf
 ├── 📂 docs/                       📐 Draw.io Security Architecture Diagrams
 │   ├── 📐 security_architecture.drawio.svg # 4-Layer Security & RA 10173 Defense SVG diagram
 │   └── 📐 security_architecture.drawio     # Editable Draw.io source for security architecture
