@@ -1,4 +1,11 @@
-# 🎓 EmpowerED API — Institutional OBE & ABET Analytics Middleware
+# 🎓 EmpowerED API — Institutional OBE & ABET Analytics Middleware (`CHED - OAS`)
+
+> 🏛️ **OFFICIAL COURSE & PROJECT IDENTIFICATION:**  
+> **Course & Section:** `MANACQ 413 — IS Strategy Management & Acquisition (BSIS 4C)`  
+> **CHED System Code & Title:** `OAS — Outcomes Assessment & Accreditation System (EmpowerED API v2.0)`  
+> **Proponent / Lead Developer:** `John Tyrone Pagunsan Coronel` ([`@TheUnshackled1`](https://github.com/TheUnshackled1))  
+> **Instructor / Collaborator:** `Prof. Jose Leo G. Redoblo` ([`@ZeroJuantoo`](https://github.com/ZeroJuantoo))  
+> **System Status:** `100% Working Full-Stack Web Application & REST API Middleware (23/23 Automated Tests Passing)`
 
 > **A full-stack Outcomes-Based Education (OBE) & ABET Accreditation Analytics Middleware built with Django 6.0 and Django REST Framework for the Technological Institute of the Philippines (T.I.P.). Designed for direct Canvas LMS LTI 1.3 rubric ingestion, dynamic I/E/R course outcome mapping, 6-axis student competency radar analytics, RA 10173 SHA-256 encrypted DPA audit logging, dual-mode Microsoft/Outlook OAuth 2.0 & expiring session security, and automated T.I.P. Black & Gold ABET Self-Study Report (SSR) PDF compilation.**
 
@@ -386,7 +393,8 @@ All **23 automated unit & integration tests** validate auto-seeding, authenticat
 │   │   ├── 📸 05_competency_radar.png
 │   │   ├── 📸 06_dpa_audit_logs.png
 │   │   ├── 📸 07_abet_pdf_export.png
-│   │   └── 📸 08_tip_oas_print_preview.png
+│   │   ├── 📸 08_tip_oas_print_preview.png
+│   │   └── 📸 09_github_collaborator_zerojuantoo.png
 │   ├── 📖 CHED_PROPOSAL_STATUS_1.md
 │   ├── 📕 CHED_Proposal_Status_1_OAS_Evidence.pdf
 │   ├── 📖 CHED_PROPOSAL_STATUS_2.md
