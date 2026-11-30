@@ -1,11 +1,23 @@
 # 🎓 EmpowerED API — Institutional OBE & ABET Analytics Middleware (`CHED - OAS`)
 
-> 🏛️ **OFFICIAL COURSE & PROJECT IDENTIFICATION:**  
-> **Course & Section:** `MANACQ 413 — IS Strategy Management & Acquisition (BSIS 4C)`  
-> **CHED System Code & Title:** `OAS — Outcomes Assessment & Accreditation System (EmpowerED API v2.0)`  
-> **Proponent / Lead Developer:** `John Tyrone Pagunsan Coronel` ([`@TheUnshackled1`](https://github.com/TheUnshackled1))  
-> **Instructor / Collaborator:** `Prof. Jose Leo G. Redoblo` ([`@ZeroJuantoo`](https://github.com/ZeroJuantoo))  
-> **System Status:** `100% Working Full-Stack Web Application & REST API Middleware (23/23 Automated Tests Passing)`
+<!--
+🏛️ OFFICIAL COURSE & PROJECT IDENTIFICATION:
+Course & Section: MANACQ 413 — IS Strategy Management & Acquisition (BSIS 4C)
+CHED System Code & Title: OAS — Outcomes Assessment & Accreditation System (EmpowerED API v2.0)
+Proponent / Lead Developer: John Tyrone Pagunsan Coronel ([@TheUnshackled1](https://github.com/TheUnshackled1))
+Instructor / Collaborator: Prof. Jose Leo G. Redoblo ([@ZeroJuantoo](https://github.com/ZeroJuantoo))
+System Status: 100% Working Full-Stack Web Application & REST API Middleware (23/23 Automated Tests Passing)
+-->
+
+### 🖥️ Web Application Output Preview
+
+| 01. Institutional Login & Microsoft OAuth | 02. Administrative Analytics Dashboard | 03. Live LTI 1.3 API Sync Pipeline | 04. Curriculum I/E/R Course Matrix |
+| :---: | :---: | :---: | :---: |
+| ![Login Screen](documents/screenshots/01_login_oauth_screen.png) | ![Analytics Dashboard](documents/screenshots/02_analytics_dashboard.png) | ![API Sync Pipeline](documents/screenshots/03_api_sync_pipeline.png) | ![Course Matrix](documents/screenshots/04_course_outcome_matrix.png) |
+
+| 05. 6-Axis Student Competency Radar | 06. RA 10173 DPA Encrypted Audit Logs | 07. ABET SSR PDF Export Portal | 08. T.I.P. Printable ABET SSR Dossier |
+| :---: | :---: | :---: | :---: |
+| ![Competency Radar](documents/screenshots/05_competency_radar.png) | ![DPA Audit Logs](documents/screenshots/06_dpa_audit_logs.png) | ![ABET PDF Export](documents/screenshots/07_abet_pdf_export.png) | ![Printable ABET SSR](documents/screenshots/08_tip_oas_print_preview.png) |
 
 > **A full-stack Outcomes-Based Education (OBE) & ABET Accreditation Analytics Middleware built with Django 6.0 and Django REST Framework for the Technological Institute of the Philippines (T.I.P.). Designed for direct Canvas LMS LTI 1.3 rubric ingestion, dynamic I/E/R course outcome mapping, 6-axis student competency radar analytics, RA 10173 SHA-256 encrypted DPA audit logging, dual-mode Microsoft/Outlook OAuth 2.0 & expiring session security, and automated T.I.P. Black & Gold ABET Self-Study Report (SSR) PDF compilation.**
 
@@ -194,16 +206,6 @@ stateDiagram-v2
     RBACCheck --> ActiveWorkspace: Blocked (403 Clearance Warning Modal)
     ActiveWorkspace --> Unauthenticated: 15m Inactivity Timeout or Click Logout (/logout/)
 ```
-
-### 🖥️ Web Application Output Preview
-
-| 01. Institutional Login & Microsoft OAuth | 02. Administrative Analytics Dashboard | 03. Live LTI 1.3 API Sync Pipeline | 04. Curriculum I/E/R Course Matrix |
-| :---: | :---: | :---: | :---: |
-| ![Login Screen](documents/screenshots/01_login_oauth_screen.png) | ![Analytics Dashboard](documents/screenshots/02_analytics_dashboard.png) | ![API Sync Pipeline](documents/screenshots/03_api_sync_pipeline.png) | ![Course Matrix](documents/screenshots/04_course_outcome_matrix.png) |
-
-| 05. 6-Axis Student Competency Radar | 06. RA 10173 DPA Encrypted Audit Logs | 07. ABET SSR PDF Export Portal | 08. T.I.P. Printable ABET SSR Dossier |
-| :---: | :---: | :---: | :---: |
-| ![Competency Radar](documents/screenshots/05_competency_radar.png) | ![DPA Audit Logs](documents/screenshots/06_dpa_audit_logs.png) | ![ABET PDF Export](documents/screenshots/07_abet_pdf_export.png) | ![Printable ABET SSR](documents/screenshots/08_tip_oas_print_preview.png) |
 
 ---
 
