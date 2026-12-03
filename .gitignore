@@ -20,3 +20,9 @@ env/
 .vscode/
 .idea/
 
+# Local Documents (ignore all except README screenshots)
+documents/*
+!documents/screenshots/
+!documents/screenshots/**
+
+
